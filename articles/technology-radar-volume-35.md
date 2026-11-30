@@ -86,7 +86,7 @@ Le Radar n’est pas une feuille de route à recopier. C’est un ensemble de si
 
 - [Technology Radar, volume 35 — Thoughtworks (PDF anglais)](https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_en.pdf), novembre 2026.
 - [Technology Radar — présentation et version interactive](https://www.thoughtworks.com/radar), consulté le 15 novembre 2026.
-- [Macro trends in the tech industry | November 2026 — Chris Ford, Thoughtworks](https://www.thoughtworks.com/en-us/insights/blog/technology-strategy/macro-trends-tech-industry-november-2026), publié le 4 novembre 2026 ; consulté le 16 novembre 2026.
+- [Macro trends in the tech industry - November 2026 — Chris Ford, Thoughtworks](https://www.thoughtworks.com/en-us/insights/blog/technology-strategy/macro-trends-tech-industry-november-2026), publié le 4 novembre 2026 ; consulté le 16 novembre 2026.
 
 Le statut et les références du volume ont été vérifiés le 15 novembre 2026 ; l’article de Chris Ford a été consulté le 16 novembre 2026.
 
