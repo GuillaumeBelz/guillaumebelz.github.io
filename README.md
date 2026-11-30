@@ -1,6 +1,7 @@
 
 ## Blog
 
+- **2026-11-15** — [Les nouveautés de C++23 : une sélection](articles/nouveautes-cpp23.md)
 - **2026-11-15** — [Technology Radar vol. 35 : au-delà du modèle, l’ingénierie de l’IA](articles/technology-radar-volume-35.md)
 - **2026-11-13** — [Le développement piloté par les spécifications](articles/developpement-pilote-par-specifications.md)
 - **2026-11-12** — [Compatibilité ABI : pourquoi s’en soucier quand on crée une bibliothèque ?](articles/compatibilite-abi.md)
