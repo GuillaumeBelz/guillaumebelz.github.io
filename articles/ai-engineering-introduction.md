@@ -2,6 +2,7 @@
 # AI engineering : introduction à la série
 
 - **Créé le :** 30 novembre 2026
+- **Dernière mise à jour :** 30 novembre 2026
 - **Série :** AI engineering — 0/5
 - **Rédaction :** avec l’aide de l’IA
 - [Retour au README du dépôt](../README.md)
@@ -19,6 +20,8 @@ Un **modèle de langage** produit des réponses à partir des informations qui l
 | **Prompt** : la demande et les consignes | Que veut-on obtenir ? | Décrire le bogue, les contraintes et les critères de réussite. |
 | **Contexte** : les informations disponibles au moment utile | Que faut-il savoir pour agir ? | Fournir les fichiers pertinents, les conventions et les résultats des tests. |
 | **Harness** : l’environnement qui encadre l’agent | Avec quels outils, permissions et contrôles travaille-t-il ? | Limiter les accès, exécuter des vérifications et prévoir une revue humaine. |
+
+![Le prompt est inclus dans le contexte fourni au modèle ; le harness encadre l’agent avec des outils, des permissions et des vérifications.](./images/prompt-contexte-harness.svg)
 
 Ce découpage est une aide à la réflexion, pas une frontière universelle. Le prompt fait partie du contexte ; le harness peut préparer ce contexte et inclure des instructions. La documentation d’[Anthropic sur l’ingénierie des prompts](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) insiste sur les critères de réussite et leur évaluation. Son article sur l’[ingénierie du contexte](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents) étend la question à l’ensemble des informations fournies au modèle. Birgitta Böckeler présente quant à elle le [harness des agents de code](https://martinfowler.com/articles/harness-engineering.html) comme un environnement de guides et de contrôles, dont le périmètre dépend du point de vue adopté.
 
@@ -68,3 +71,4 @@ Sources consultées le 30 novembre 2026. Les termes et les pratiques évoluent ;
 ## Historique des mises à jour
 
 - 2026-11-30 — Création de l’article.
+- 2026-11-30 — Ajout d’un schéma présentant le prompt, le contexte et le harness.
