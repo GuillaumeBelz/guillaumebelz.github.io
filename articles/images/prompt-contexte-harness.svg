@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="590" viewBox="0 0 1120 590" role="img" aria-labelledby="title desc">
+  <title id="title">Prompt, contexte et harness autour d’un agent</title>
+  <desc id="desc">Le harness encadre le travail de l’agent avec des outils, des permissions et des vérifications. Le contexte transmis au modèle comprend le prompt, c’est-à-dire la demande et les consignes, ainsi que d’autres informations utiles comme les fichiers et les résultats des tests.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8 Z" fill="#475569"/></marker>
+    <style>
+      text { font-family: sans-serif; fill: #1e293b; }
+      .title { font-size: 23px; font-weight: 700; }
+      .heading { font-size: 19px; font-weight: 700; }
+      .label { font-size: 16px; font-weight: 700; }
+      .small { font-size: 15px; }
+      .flow { fill: none; stroke: #475569; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="1120" height="590" rx="14" fill="#f8fafc"/>
+  <text class="title" x="560" y="38" text-anchor="middle">Trois éléments complémentaires autour d’un agent</text>
+
+  <rect x="25" y="65" width="1070" height="495" rx="14" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="2"/>
+  <text class="heading" x="50" y="98">Harness — l’environnement qui encadre l’agent</text>
+  <text class="small" x="50" y="124">Prépare les informations, donne accès aux outils et organise les contrôles.</text>
+
+  <rect x="55" y="160" width="610" height="250" rx="12" fill="#eff6ff" stroke="#60a5fa" stroke-width="2"/>
+  <text class="heading" x="80" y="191">Contexte — les informations fournies au modèle</text>
+  <text class="small" x="80" y="216">Ce que le modèle reçoit pour travailler à ce moment.</text>
+  <rect x="80" y="237" width="560" height="78" rx="9" fill="#fff7ed" stroke="#fb923c" stroke-width="2"/>
+  <text class="label" x="100" y="266">Prompt — la demande et les consignes</text>
+  <text class="small" x="100" y="293">Exemple : corriger le bogue en préservant le comportement attendu.</text>
+  <text class="label" x="80" y="350">Autres informations utiles</text>
+  <text class="small" x="80" y="377">Fichiers pertinents · conventions · résultats de tests</text>
+
+  <path class="flow" d="M665 285 H750"/>
+  <rect x="750" y="215" width="280" height="140" rx="12" fill="#fff" stroke="#64748b" stroke-width="2"/>
+  <text class="heading" x="890" y="255" text-anchor="middle">Agent</text>
+  <text class="small" x="890" y="284" text-anchor="middle">Modèle de langage</text>
+  <text class="small" x="890" y="309" text-anchor="middle">et outils autorisés</text>
+  <text class="small" x="890" y="335" text-anchor="middle">pour accomplir la tâche</text>
+
+  <rect x="55" y="445" width="290" height="82" rx="9" fill="#fff" stroke="#c4b5fd"/>
+  <text class="label" x="200" y="475" text-anchor="middle">Outils</text>
+  <text class="small" x="200" y="502" text-anchor="middle">Recherche · lecture · modification</text>
+  <rect x="370" y="445" width="290" height="82" rx="9" fill="#fff" stroke="#c4b5fd"/>
+  <text class="label" x="515" y="475" text-anchor="middle">Permissions</text>
+  <text class="small" x="515" y="502" text-anchor="middle">Accès et actions autorisés</text>
+  <rect x="685" y="445" width="345" height="82" rx="9" fill="#fff" stroke="#c4b5fd"/>
+  <text class="label" x="857" y="475" text-anchor="middle">Vérifications</text>
+  <text class="small" x="857" y="502" text-anchor="middle">Tests · contrôles · revue humaine</text>
+</svg>
