@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1310" height="510" viewBox="0 0 1310 510" role="img" aria-labelledby="title desc">
+  <title id="title">Améliorer un prompt par itérations</title>
+  <desc id="desc">Définir les critères de réussite, développer des cas de test, rédiger un prompt, le tester sur ces cas et évaluer les réponses. Si les critères ne sont pas atteints, modifier le prompt et recommencer les tests. Sinon, conserver la version retenue.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0 L10 4 L0 8 Z" fill="#475569"/></marker>
+    <style>
+      text { font-family: sans-serif; fill: #1e293b; }
+      .title { font-size: 23px; font-weight: 700; }
+      .label { font-size: 17px; font-weight: 700; }
+      .small { font-size: 14px; }
+      .flow { fill: none; stroke: #475569; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="1310" height="510" rx="14" fill="#f8fafc"/>
+  <text class="title" x="655" y="38" text-anchor="middle">Améliorer un prompt par itérations</text>
+
+  <rect x="20" y="95" width="230" height="113" rx="10" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="2"/>
+  <text class="label" x="135" y="129" text-anchor="middle">Définir la réussite</text>
+  <text class="small" x="135" y="155" text-anchor="middle">Objectif et critères</text>
+  <text class="small" x="135" y="179" text-anchor="middle">de qualité</text>
+
+  <rect x="280" y="95" width="230" height="113" rx="10" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="2"/>
+  <text class="label" x="395" y="129" text-anchor="middle">Développer les cas de test</text>
+  <text class="small" x="395" y="155" text-anchor="middle">Cas ordinaires, incomplets</text>
+  <text class="small" x="395" y="179" text-anchor="middle">et cas limites</text>
+
+  <rect x="540" y="95" width="230" height="113" rx="10" fill="#fff7ed" stroke="#fb923c" stroke-width="2"/>
+  <text class="label" x="655" y="129" text-anchor="middle">Rédiger le prompt</text>
+  <text class="small" x="655" y="155" text-anchor="middle">Tâche, contraintes</text>
+  <text class="small" x="655" y="179" text-anchor="middle">et format attendu</text>
+
+  <rect x="800" y="95" width="230" height="113" rx="10" fill="#eff6ff" stroke="#60a5fa" stroke-width="2"/>
+  <text class="label" x="915" y="129" text-anchor="middle">Tester</text>
+  <text class="small" x="915" y="155" text-anchor="middle">Exécuter les cas</text>
+  <text class="small" x="915" y="179" text-anchor="middle">et recueillir les réponses</text>
+
+  <rect x="1060" y="95" width="230" height="113" rx="10" fill="#eff6ff" stroke="#60a5fa" stroke-width="2"/>
+  <text class="label" x="1175" y="129" text-anchor="middle">Évaluer</text>
+  <text class="small" x="1175" y="155" text-anchor="middle">Comparer les réponses</text>
+  <text class="small" x="1175" y="179" text-anchor="middle">selon les critères</text>
+
+  <path class="flow" d="M250 151 H280"/>
+  <path class="flow" d="M510 151 H540"/>
+  <path class="flow" d="M770 151 H800"/>
+  <path class="flow" d="M1030 151 H1060"/>
+  <path class="flow" d="M1175 208 V260"/>
+
+  <path d="M1175 260 L1269 315 L1175 370 L1081 315 Z" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+  <text class="label" x="1175" y="311" text-anchor="middle">Critères</text>
+  <text class="label" x="1175" y="333" text-anchor="middle">atteints ?</text>
+
+  <rect x="800" y="275" width="230" height="80" rx="10" fill="#fff7ed" stroke="#fb923c" stroke-width="2"/>
+  <text class="label" x="915" y="307" text-anchor="middle">Modifier le prompt</text>
+  <text class="small" x="915" y="333" text-anchor="middle">puis refaire les tests</text>
+  <path class="flow" d="M1081 315 H1030"/>
+  <text class="small" x="1055" y="305" text-anchor="middle">Non</text>
+  <path class="flow" d="M800 315 H655 V208"/>
+
+  <rect x="1060" y="423" width="230" height="60" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text class="label" x="1175" y="459" text-anchor="middle">Conserver cette version</text>
+  <path class="flow" d="M1175 370 V423"/>
+  <text class="small" x="1189" y="402">Oui</text>
+</svg>
