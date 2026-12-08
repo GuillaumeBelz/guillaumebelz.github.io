@@ -1,7 +1,7 @@
 
 ## Blog
 
-- **2026-11-30** — [Prompt engineering : formuler une demande que l’on peut évaluer](articles/prompt-engineering.md)
+- **2026-12-01** — [Prompt engineering : formuler une demande que l’on peut évaluer](articles/ai-engineering/prompt-engineering/prompt-engineering.md) — introduction de la série
 - **2026-11-30** — [AI engineering : introduction à la série](articles/ai-engineering-introduction.md)
 - **2026-11-15** — [Les nouveautés de C++23 : une sélection](articles/nouveautes-cpp23.md)
 - **2026-11-15** — [Technology Radar vol. 35 : au-delà du modèle, l’ingénierie de l’IA](articles/technology-radar-volume-35.md)
