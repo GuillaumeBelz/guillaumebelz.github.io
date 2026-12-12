@@ -2,12 +2,12 @@
 ## Blog
 
 - **2026-12-01** — [Prompt engineering : formuler une demande que l’on peut évaluer](articles/ai-engineering/prompt-engineering/prompt-engineering.md) — introduction de la série
-- **2026-11-30** — [AI engineering : introduction à la série](articles/ai-engineering-introduction.md)
-- **2026-11-15** — [Les nouveautés de C++23 : une sélection](articles/nouveautes-cpp23.md)
+- **2026-11-30** — [AI engineering : introduction à la série](articles/ai-engineering/ai-engineering-introduction.md)
+- **2026-11-15** — [Les nouveautés de C++23 : une sélection](articles/cpp23/nouveautes-cpp23.md)
 - **2026-11-15** — [Technology Radar vol. 35 : au-delà du modèle, l’ingénierie de l’IA](articles/technology-radar-volume-35.md)
 - **2026-11-13** — [Le développement piloté par les spécifications](articles/developpement-pilote-par-specifications.md)
 - **2026-11-12** — [Compatibilité ABI : pourquoi s’en soucier quand on crée une bibliothèque ?](articles/compatibilite-abi.md)
-- **2026-11-11** — [Les nouveautés envisagées pour C++26](articles/nouveautes-cpp26.md)
+- **2026-11-11** — [Les nouveautés envisagées pour C++26](articles/cpp26/nouveautes-cpp26.md)
 - **2021-04-04** — [Comprendre les pointeurs en C et C++](articles/pointeurs.md)
 - **2019-09-19** — [Sémantiques](articles/semantiques.md)
 - **2018-05-17** — [Sélections de ressources pour le C++, Qt et le développement en général](articles/ressources.md)
@@ -29,8 +29,6 @@ Cette série de tutoriels présente l'installation et les premiers pas avec Qt 6
 - [Apprendre le C++ en utilisant les IA de modèle de langage](exercices/chatgpt.md)
 
 ## Club de lecture
-
-- [Club de lecture du discord NaN](club-lecture/)
 
 - [Mes critiques de livres](critiques.md)
 
