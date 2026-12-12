@@ -1,7 +1,7 @@
 # Prompt engineering : formuler une demande que l’on peut évaluer
 
 - **Créé le :** 30 novembre 2026
-- **Dernière mise à jour :** 2 décembre 2026
+- **Dernière mise à jour :** 11 décembre 2026
 - **Séries :** AI engineering — 1/5 ; Prompt engineering — 1/4
 - **Rédaction :** avec l’aide de l’IA
 - [Retour au README du dépôt](../../../README.md)
@@ -55,7 +55,7 @@ Des instructions directes et non contradictoires sont généralement plus facile
 
 Un exemple de réponse peut clarifier une convention difficile à décrire, comme le ton, la granularité ou les champs d’un résultat. Il doit toutefois être représentatif : un exemple ambigu ou incorrect risque d’enseigner précisément le comportement que l’on voulait éviter. Des exemples ne compensent pas non plus une consigne qui ne dit pas quel résultat est souhaité.
 
-Les techniques varient selon le modèle, la tâche et l’interface. Le [Prompt Engineering Guide](https://www.promptingguide.ai/) rassemble des méthodes et des références ; la [documentation d’Anthropic sur l’ingénierie des prompts](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) rappelle un préalable utile : définir des critères de succès et disposer de moyens d’évaluer le résultat avant d’optimiser le prompt.
+Les techniques varient selon le modèle, la tâche et l’interface. Le [Prompt Engineering Guide](https://www.promptingguide.ai/) rassemble des méthodes et des références ; le [guide d’ingénierie des prompts d’OpenAI](https://developers.openai.com/api/docs/guides/prompt-engineering?api-mode=responses) présente notamment des techniques adaptées à ses modèles et à sa Responses API ; la [documentation d’Anthropic sur l’ingénierie des prompts](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) rappelle un préalable utile : définir des critères de succès et disposer de moyens d’évaluer le résultat avant d’optimiser le prompt.
 
 ## Réutiliser un préfixe stable avec le prompt caching
 
@@ -103,14 +103,16 @@ L’ingénierie des prompts reste donc un outil important, mais elle traite une 
 ## Sources
 
 - [Prompt Engineering Guide](https://www.promptingguide.ai/) — techniques, ressources et limites de l’ingénierie des prompts.
+- [Prompt engineering — OpenAI](https://developers.openai.com/api/docs/guides/prompt-engineering?api-mode=responses) — techniques adaptées aux modèles et à la Responses API d’OpenAI.
 - [Prompt engineering overview — Anthropic](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) — critères de succès, évaluation et choix de la bonne solution.
 - [Prompt caching — OpenAI](https://developers.openai.com/api/docs/guides/prompt-caching) — fonctionnement, préfixes réutilisables et bénéfices possibles de la mise en cache.
 - [How caching works — Hugging Face](https://huggingface.co/docs/transformers/main/en/cache_explanation) — résultats intermédiaires et mise en cache par couche d’attention.
 
-Sources revérifiées le 2 décembre 2026. La grille et la procédure sont des propositions pratiques, pas des résultats mesurés ici. Les conseils propres à un modèle peuvent évoluer avec ses versions et sa documentation.
+Sources revérifiées le 11 décembre 2026. La grille et la procédure sont des propositions pratiques, pas des résultats mesurés ici. Les conseils propres à un modèle peuvent évoluer avec ses versions et sa documentation.
 
 ## Historique des mises à jour
 
 - 2026-11-30 — Création de l'article.
 - 2026-12-01 — Ajout du parcours de la série sur les prompts, les tests et la revue.
 - 2026-12-02 — Explicitation des neuf points d’une demande vérifiable ; distinction des caches et procédure de mesure des gains.
+- 2026-12-11 — Ajout du guide d’ingénierie des prompts d’OpenAI.
