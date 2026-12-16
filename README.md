@@ -1,6 +1,7 @@
 
 ## Blog
 
+- **2026-12-15** — [Quinze coureurs, une même graine : ce que Blacklight a trouvé dans 500 publications scientifiques](articles/blacklight-donnees-pseudo-aleatoires.md)
 - **2026-12-11** — [Prompt engineering 2/5 : concevoir un prompt comme un contrat vérifiable](articles/ai-engineering/prompt-engineering/prompt-contrats-et-evaluation.md)
 - **2026-12-01** — [Prompt engineering 1/5 : formuler une demande que l’on peut évaluer](articles/ai-engineering/prompt-engineering/prompt-engineering.md)
 - **2026-11-30** — [AI engineering : introduction à la série](articles/ai-engineering/ai-engineering-introduction.md)
