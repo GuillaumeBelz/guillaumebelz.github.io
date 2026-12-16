@@ -1,6 +1,7 @@
 
 ## Blog
 
+- **2026-12-15** — [Lean : écrire des mathématiques que l’ordinateur peut vérifier](articles/introduction-lean.md)
 - **2026-12-15** — [Un poste de chauffeur, un contrat pour le front : comment un réseau russe a utilisé Claude](articles/claude-recrutement-trompeur-armee-russe.md)
 - **2026-12-15** — [Quinze coureurs, une même graine : ce que Blacklight a trouvé dans 500 publications scientifiques](articles/blacklight-donnees-pseudo-aleatoires.md)
 - **2026-12-11** — [Prompt engineering 2/5 : concevoir un prompt comme un contrat vérifiable](articles/ai-engineering/prompt-engineering/prompt-contrats-et-evaluation.md)
